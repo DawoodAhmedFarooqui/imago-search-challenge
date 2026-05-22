@@ -1,0 +1,18 @@
+{
+  "name": "imago-search-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "IMAGO Coding Challenge — custom in-memory search engine for media metadata",
+  "scripts": {
+    "dev": "pnpm -r --parallel --filter=./apps/* dev",
+    "dev:api": "pnpm --filter @imago/api dev",
+    "dev:web": "pnpm --filter @imago/web dev",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint",
+    "test": "pnpm -r test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "packageManager": "pnpm@9.15.9"
+}

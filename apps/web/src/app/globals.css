@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: light;
+  }
+  body {
+    @apply bg-ink-50 text-ink-900 antialiased;
+  }
+  mark {
+    @apply bg-yellow-200 px-0.5 rounded-sm text-ink-900;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-ink-900 ring-offset-2 ring-offset-ink-50;
+  }
+}
